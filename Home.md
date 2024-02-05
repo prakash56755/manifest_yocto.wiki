@@ -30,7 +30,7 @@
 
 `cd source`
 
-**Source the oe-init-build-env script to start compiling the yocto**
+ source the oe-init-build-env script.
 
 `source oe-init-build-env build-varisicte-qemuarm64`
 
