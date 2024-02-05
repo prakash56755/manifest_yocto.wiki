@@ -30,7 +30,7 @@
 
 `cd source`
 
- source the oe-init-build-env script.
+###  source the oe-init-build-env script
 
 `source oe-init-build-env build-varisicte-qemuarm64`
 
