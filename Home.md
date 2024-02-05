@@ -19,11 +19,13 @@ Use ubuntu 22.04 or ubuntu 20.04
 `sudo curl http://commondatastorage.googleapis.com/git-repo-downloads/repo > /usr/bin/repo`
 `sudo chmod a+x /usr/bin/repo`
 
-Fetch yocto source:
+### Fetch yocto source:
 
-mkdir -p /home/user/var-qemuarm64
+`mkdir -p /home/user/var-qemuarm64`
 
-cd /home/user/var-qemuarm64
+`cd /home/user/var-qemuarm64`
+
+***
 
 repo init -u https://github.com/prakash56755/manifest_yocto -b kirkstone -m kirkstone-var-qemu-1-1.0.xml
  
@@ -74,3 +76,7 @@ docker build -t qemu_yocto --build-arg username=yocto .
 Docker Run:
 
 docker run -it --rm --name=yocto_container --ipc=host --user=$UID --volume $(pwd):/home/yocto -w /home/yocto qemu_yocto
+
+***
+
+***
