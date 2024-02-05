@@ -30,17 +30,17 @@
 
 `cd source`
 
-###  source the oe-init-build-env script
+###  source the oe-init-build-env script:
 
 `source oe-init-build-env build-varisicte-qemuarm64`
 
-After the above step it will create a directory build-varisicte-qemuarm64 
+After the above step it will create a directory build-varisicte-qemuarm64 and jump to directory build-varisicte-qemuarm64
 
 Then open conf/local.conf , then change the Machine name to compile the variscite-qemu64
 
-change the machine name from MACHINE ??= "qemux86-64" to 
+change the machine name from **MACHINE ??= "qemux86-64"** to 
 
-MACHINE ??= "variscite-qemuarm64"
+**MACHINE ??= "variscite-qemuarm64"**
 
 Then add the custom layer in bblayer.conf using the below command
 
