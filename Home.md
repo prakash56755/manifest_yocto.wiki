@@ -1,9 +1,7 @@
 # Install Yocto development Environment
 
 
-### Install the necessary packages in ubuntu:
-
-**Use ubuntu 22.04 or ubuntu 20.04**
+### Install the necessary packages in ubuntu in 22.04 or 20.04:
 
 `sudo apt-get update`
 
@@ -26,14 +24,13 @@
 
 `cd /home/user/var-qemuarm64`
 
-
-repo init -u https://github.com/prakash56755/manifest_yocto -b kirkstone -m kirkstone-var-qemu-1-1.0.xml
+`repo init -u https://github.com/prakash56755/manifest_yocto -b kirkstone -m kirkstone-var-qemu-1-1.0.xml`
  
-repo sync -j24
+`repo sync -j24`
 
-cd source
+`cd source`
 
-source oe-init-build-env build-varisicte-qemuarm64
+`source oe-init-build-env build-varisicte-qemuarm64`
 
 After the above step it will create a directory build-varisicte-qemuarm64 
 
