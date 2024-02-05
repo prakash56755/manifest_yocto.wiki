@@ -1,6 +1,6 @@
-# **Install Yocto development Environment**
+# Install Yocto development Environment**
 
-### ## Use ubuntu 22.04 or ubuntu 20.04
+### Use ubuntu 22.04 or ubuntu 20.04
 
 ### Install the necessary packages in ubuntu:
 
