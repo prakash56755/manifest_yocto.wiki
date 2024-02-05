@@ -55,24 +55,24 @@ Add custom meta layer in bblayer.conf using add-layer command.
 `bitbake var-qemu-console-image`
 
 
-### To run variscite qemu:
+### To run variscite qemuarm64:
 
 `DEVICE_TREE=tmp/deploy/images/variscite-qemuarm64/var-qemu-arm64.dtb runqemu tmp/deploy/images/variscite-qemuarm64/ nographic`
 
 
-if you want to use Dockerfile to compile yocto.
+### if you want to use Dockerfile to compile yocto.
 
-git clone https://github.com/prakash56755/docker_yocto.git
+`git clone https://github.com/prakash56755/docker_yocto.git`
 
-cd docker_yocto
+`cd docker_yocto`
 
-Docker build:
+### Docker build:
 
 docker build -t qemu_yocto --build-arg username=yocto .
 
-Docker Run:
+### Docker Run:
 
-docker run -it --rm --name=yocto_container --ipc=host --user=$UID --volume $(pwd):/home/yocto -w /home/yocto qemu_yocto
+`docker run -it --rm --name=yocto_container --ipc=host --user=$UID --volume $(pwd):/home/yocto -w /home/yocto qemu_yocto`
 
 ***
 
