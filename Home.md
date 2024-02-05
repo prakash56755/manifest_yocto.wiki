@@ -38,27 +38,26 @@ After the above step it will create a directory build-varisicte-qemuarm64 and ju
 
 Now open **conf/local.conf** and change the Machine name to compile the variscite-qemu64
 
-change the machine name from **MACHINE ??= "qemux86-64"** to  **MACHINE ??= "variscite-qemuarm64"**
+Change the machine name from **MACHINE ??= "qemux86-64"** to  **MACHINE ??= "variscite-qemuarm64"**
 
+Add custom meta layer in bblayer.conf using add-layer command.
 
-Then add the custom layer in bblayer.conf using the below command
-
- bitbake-layers add-layer ../meta-variscite-qemu/
+` bitbake-layers add-layer ../meta-variscite-qemu/`
  
- bitbake-layers add-layer ../meta-openembedded/meta-oe/
+ `bitbake-layers add-layer ../meta-openembedded/meta-oe/`
  
- bitbake-layers add-layer ../meta-openembedded/meta-python/
+ `bitbake-layers add-layer ../meta-openembedded/meta-python/`
  
- bitbake-layers add-layer ../meta-openembedded/meta-networking/
+ `bitbake-layers add-layer ../meta-openembedded/meta-networking/`
 
-Now start the building the image using the below command.
+### Build the Yocto image:
 
-bitbake var-qemu-console-image
+`bitbake var-qemu-console-image`
 
 
-To run variscite qemu:
+### To run variscite qemu:
 
-DEVICE_TREE=tmp/deploy/images/variscite-qemuarm64/var-qemu-arm64.dtb runqemu tmp/deploy/images/variscite-qemuarm64/ nographic
+`DEVICE_TREE=tmp/deploy/images/variscite-qemuarm64/var-qemu-arm64.dtb runqemu tmp/deploy/images/variscite-qemuarm64/ nographic`
 
 
 if you want to use Dockerfile to compile yocto.
