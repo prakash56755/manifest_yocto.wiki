@@ -3,7 +3,7 @@
 
 ### Install the necessary packages in ubuntu:
 
-Use ubuntu 22.04 or ubuntu 20.04
+**Use ubuntu 22.04 or ubuntu 20.04**
 
 `sudo apt-get update`
 
@@ -26,7 +26,6 @@ Use ubuntu 22.04 or ubuntu 20.04
 
 `cd /home/user/var-qemuarm64`
 
-***
 
 repo init -u https://github.com/prakash56755/manifest_yocto -b kirkstone -m kirkstone-var-qemu-1-1.0.xml
  
