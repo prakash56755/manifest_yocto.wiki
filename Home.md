@@ -12,13 +12,13 @@
 `tftpd tftp nfs-kernel-server libncurses5 libc6-i386 libstdc++6-i386-cross libgcc1-i386-cross lib32z1 `
 `device-tree-compiler curl mtd-utils u-boot-tools net-tools swig rust-all  tmux`
 
-### Install repo:
+#  Install repo:
 
 `sudo curl http://commondatastorage.googleapis.com/git-repo-downloads/repo > /usr/bin/repo`
 
 `sudo chmod a+x /usr/bin/repo`
 
-### Fetch yocto source:
+#  Fetch yocto source:
 
 `mkdir -p /home/user/var-qemuarm64`
 
@@ -30,7 +30,7 @@
 
 `cd source`
 
-###  source the oe-init-build-env script:
+#   source the oe-init-build-env script:
 
 `source oe-init-build-env build-varisicte-qemuarm64`
 
@@ -50,12 +50,12 @@ Add custom meta layer in bblayer.conf using add-layer command.
  
  `bitbake-layers add-layer ../meta-openembedded/meta-networking/`
 
-### Build the Yocto image:
+#  Build the Yocto image:
 
 `bitbake var-qemu-console-image`
 
 
-### To run variscite qemuarm64:
+#  To run variscite qemuarm64:
 
 `DEVICE_TREE=tmp/deploy/images/variscite-qemuarm64/var-qemu-arm64.dtb runqemu tmp/deploy/images/variscite-qemuarm64/ nographic`
 
